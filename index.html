@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pusat Studi Bahasa &#8211; Universitas Pattimura</title>
+<meta name="google-site-verification" content="SrTZawFSaLAONuV52vjH13dAEw3zOeO0J7W9G7wwpi8" />
+<link rel="icon" href="https://psb.unpatti.ac.id/wp-content/uploads/2024/09/cropped-logounpatti-32x32.png" sizes="32x32" />
+<style>
+/* === RESET & BASE === */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  background: #fff;
+}
+a { color: #0073aa; text-decoration: none; }
+a:hover { color: #00a0d2; text-decoration: underline; }
+img { max-width: 100%; height: auto; display: block; }
+ul, ol { list-style-position: outside; }
+
+/* === SKIP LINK === */
+.skip-link {
+  position: absolute;
+  top: -9999px; left: -9999px;
+  background: #f1f1f1;
+  color: #21759b;
+  font-size: 14px;
+  padding: 8px 14px;
+  z-index: 9999;
+  text-decoration: none;
+}
+.skip-link:focus { top: 6px; left: 6px; }
+
+/* === HEADER === */
+#masthead {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 0;
+}
+.site-header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.site-branding {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.custom-logo-link img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: block;
+}
+.site-title {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+.site-title a {
+  color: #222;
+  text-decoration: none;
+}
+.site-title a:hover { color: #0073aa; text-decoration: none; }
+.site-description {
+  font-size: 14px;
+  color: #666;
+  margin: 2px 0 0;
+}
+
+/* === PRIMARY NAVIGATION === */
+#site-navigation {
+  background: #222;
+  border-top: 3px solid #0073aa;
+}
+.nav-wrapper {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+#site-navigation ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+#site-navigation ul li a {
+  display: block;
+  color: #eee;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 14px 16px;
+  transition: background 0.2s, color 0.2s;
+}
+#site-navigation ul li a:hover,
+#site-navigation ul li.current-menu-item a {
+  background: #0073aa;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* === CONTENT AREA === */
+#content {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 30px;
+}
+#primary {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 40px;
+  align-items: start;
+}
+
+/* === MAIN POSTS === */
+#main { min-width: 0; }
+
+/* Individual post/article */
+.post {
+  margin-bottom: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #eee;
+}
+.post:last-of-type { border-bottom: none; }
+
+.entry-header { margin-bottom: 10px; }
+
+.entry-title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+.entry-title a { color: #21759b; text-decoration: none; }
+.entry-title a:hover { color: #0073aa; text-decoration: underline; }
+
+.entry-meta {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 14px;
+}
+.entry-meta a { color: #21759b; }
+.entry-meta .sep { margin: 0 4px; }
+
+.entry-content {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.7;
+}
+.entry-content p { margin: 0 0 14px; }
+.entry-content ol, .entry-content ul {
+  padding-left: 24px;
+  margin-bottom: 14px;
+}
+.entry-content ol li, .entry-content ul li { margin-bottom: 5px; }
+.entry-content strong { font-weight: 700; }
+.entry-content a { color: #0073aa; }
+.entry-content h3 { font-size: 17px; font-weight: 700; margin: 0 0 10px; }
+.entry-content img {
+  margin: 12px 0;
+  max-width: 100%;
+  height: auto;
+}
+
+.entry-footer {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #777;
+}
+.entry-footer a { color: #21759b; }
+.entry-footer .cat-links,
+.entry-footer .comments-link { margin-right: 10px; }
+
+/* === POSTS NAVIGATION === */
+.posts-navigation {
+  margin-top: 10px;
+  padding-top: 20px;
+  font-size: 14px;
+}
+.posts-navigation .nav-links { display: flex; justify-content: flex-end; }
+.posts-navigation a { color: #21759b; font-weight: 600; }
+
+/* === SIDEBAR === */
+#secondary { min-width: 0; }
+
+.widget {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #eee;
+}
+.widget:last-child { border-bottom: none; }
+
+.widget-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  border-bottom: 3px solid #0073aa;
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.widget p { font-size: 14px; color: #555; line-height: 1.7; margin-bottom: 8px; }
+.widget strong { color: #333; font-weight: 700; }
+
+/* Map embed placeholder */
+.widget-map {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #ddd;
+  background: #e9edf0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #777;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.widget-map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* === FOOTER === */
+#colophon {
+  background: #222;
+  color: #aaa;
+  font-size: 13px;
+  text-align: center;
+  padding: 20px 30px;
+  margin-top: 30px;
+}
+#colophon a { color: #ccc; }
+#colophon a:hover { color: #fff; }
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  #primary { grid-template-columns: 1fr; }
+  .site-header-inner { padding: 16px; }
+  #content { padding: 20px 16px; }
+  .nav-wrapper { padding: 0 16px; }
+  .entry-title { font-size: 18px; }
+  .custom-logo-link img { width: 60px; height: 60px; }
+  .site-title { font-size: 20px; }
+}
+</style>
+</head>
+<body class="home blog">
+
+<a class="skip-link screen-reader-text" href="#site-content">Skip to content</a>
+
+<!-- ===================== HEADER ===================== -->
+<header id="masthead" class="site-header" role="banner">
+  <div class="site-header-inner">
+    <div class="site-branding">
+      <a class="custom-logo-link" href="https://psb.unpatti.ac.id/" rel="home">
+        <img
+          src="https://psb.unpatti.ac.id/wp-content/uploads/2024/09/cropped-logounpatti-192x192.png"
+          alt="Pusat Studi Bahasa"
+          width="80" height="80"
+        />
+      </a>
+      <div class="site-branding-text">
+        <p class="site-title"><a href="https://psb.unpatti.ac.id/" rel="home">Pusat Studi Bahasa</a></p>
+        <p class="site-description">Universitas Pattimura</p>
+      </div>
+    </div>
+  </div>
+</header><!-- #masthead -->
+
+<!-- ===================== NAVIGATION ===================== -->
+<nav id="site-navigation" class="main-navigation" role="navigation">
+  <div class="nav-wrapper">
+    <ul id="menu-primary-menu" class="nav-menu">
+      <li class="menu-item current-menu-item"><a href="#">Home</a></li>
+    </ul>
+  </div>
+</nav><!-- #site-navigation -->
+
+<!-- ===================== CONTENT ===================== -->
+<div id="content" class="site-content">
+  <div id="primary" class="content-area">
+
+    <!-- ===== MAIN ===== -->
+    <main id="main" class="site-main" role="main" id="site-content">
+
+      <!-- POST 1 -->
+      <article class="post hentry">
+        <header class="entry-header">
+          <h2 class="entry-title">
+            <a href="https://psb.unpatti.ac.id/2025/05/pengumuman-tes-toefl-itp-online-dan-offline-mei-2025/" rel="bookmark">
+              Pengumuman Tes TOEFL ITP Online dan Offline Mei 2025
+            </a>
+          </h2>
+          <div class="entry-meta">
+            Posted on
+            <a href="https://psb.unpatti.ac.id/2025/05/pengumuman-tes-toefl-itp-online-dan-offline-mei-2025/">May 6, 2025</a>
+            by
+            <a href="https://psb.unpatti.ac.id/author/nimdapsb/">PSB CMS Master</a>
+          </div>
+        </header>
+        <div class="entry-content">
+          <p><strong>INFORMASI PENDAFTARAN TOEFL ITP</strong></p>
+          <ol>
+            <li>PERUBAHAN BIAYA TES: Berdasarkan surat edaran dari IIEF-ETS maka mulai Januari 2025 telah dilakukan penyesuaian biaya Tes TOEFL ITP yaitu menjadi Rp. 750,000,-/peserta/tes</li>
+            <li>link pendaftaran yaitu https://bit.ly/ITPunpatti2025</li>
+            <li>Rekening transfer sudah menggunakan rekening baru.</li>
+          </ol>
+          <p>Informasi lebih jelasnya dapat dilihat pada Flyer di bawah ini:</p>
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-02-at-09.12.21-724x1024.jpeg" alt="Flyer TOEFL ITP Mei 2025 (1)" />
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-02-at-09.14.38-723x1024.jpeg" alt="Flyer TOEFL ITP Mei 2025 (2)" />
+          <p>Link Pendaftaran Dapat di Unggah pada Tautan Berikut: <a href="https://bit.ly/ITPunpatti2025" target="_blank" rel="noopener">https://bit.ly/ITPunpatti2025</a></p>
+          <p>Terima Kasih!</p>
+        </div>
+        <footer class="entry-footer">
+          <span class="cat-links">Posted in
+            <a href="https://psb.unpatti.ac.id/category/informasi/" rel="category tag">Informasi</a>,
+            <a href="https://psb.unpatti.ac.id/category/pengumuman/" rel="category tag">Pengumuman</a>
+          </span>
+          <span class="comments-link"><a href="https://psb.unpatti.ac.id/2025/05/pengumuman-tes-toefl-itp-online-dan-offline-mei-2025/#respond">Leave a comment</a></span>
+        </footer>
+      </article>
+
+      <!-- POST 2 -->
+      <article class="post hentry">
+        <header class="entry-header">
+          <h2 class="entry-title">
+            <a href="https://psb.unpatti.ac.id/2025/03/english-summer-camp-2025/" rel="bookmark">
+              English Summer Camp 2025
+            </a>
+          </h2>
+          <div class="entry-meta">
+            Posted on
+            <a href="https://psb.unpatti.ac.id/2025/03/english-summer-camp-2025/">March 25, 2025</a>
+            by
+            <a href="https://psb.unpatti.ac.id/author/nimdapsb/">PSB CMS Master</a>
+          </div>
+        </header>
+        <div class="entry-content">
+          <p>Halo semua. Dalam rangka mengisi liburan sekolah, Pusat Studi Bahasa akan melaksanakan Program English Summer Camp, untuk anak usia 7 &#8211; 14 Tahun. Bagi Bapak/Ibu yang tertarik untuk anak-anaknya mengikuti program tersebut, ayo segera mendaftar. Informasi terkait pendaftaran, silakan dibaca pada flayer di bawah ini.</p>
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2025/03/WhatsApp-Image-2025-03-25-at-09.59.25-724x1024.jpeg" alt="English Summer Camp 2025" />
+        </div>
+        <footer class="entry-footer">
+          <span class="cat-links">Posted in
+            <a href="https://psb.unpatti.ac.id/category/informasi/" rel="category tag">Informasi</a>,
+            <a href="https://psb.unpatti.ac.id/category/pengumuman/" rel="category tag">Pengumuman</a>
+          </span>
+          <span class="comments-link"><a href="https://psb.unpatti.ac.id/2025/03/english-summer-camp-2025/#respond">Leave a comment</a></span>
+        </footer>
+      </article>
+
+      <!-- POST 3 -->
+      <article class="post hentry">
+        <header class="entry-header">
+          <h2 class="entry-title">
+            <a href="https://psb.unpatti.ac.id/2025/03/informasi-tes-toefl-itp-offline-2025/" rel="bookmark">
+              Informasi Tes TOEFL ITP Offline 2025
+            </a>
+          </h2>
+          <div class="entry-meta">
+            Posted on
+            <a href="https://psb.unpatti.ac.id/2025/03/informasi-tes-toefl-itp-offline-2025/">March 25, 2025</a>
+            by
+            <a href="https://psb.unpatti.ac.id/author/nimdapsb/">PSB CMS Master</a>
+          </div>
+        </header>
+        <div class="entry-content">
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2025/03/Orange-White-Elegant-Business-Flyer-Potrait-1-724x1024.png" alt="Flyer TOEFL ITP Offline 2025" />
+          <p>Link Pendaftaran Anda dapat Unggah Pada Tautan di Bawah ini:</p>
+          <p><a href="https://bit.ly/ITPunpatti2025" target="_blank" rel="noopener">https://bit.ly/ITPunpatti2025</a></p>
+          <p>Terima Kasih!</p>
+        </div>
+        <footer class="entry-footer">
+          <span class="cat-links">Posted in
+            <a href="https://psb.unpatti.ac.id/category/informasi/" rel="category tag">Informasi</a>,
+            <a href="https://psb.unpatti.ac.id/category/pengumuman/" rel="category tag">Pengumuman</a>
+          </span>
+          <span class="comments-link"><a href="https://psb.unpatti.ac.id/2025/03/informasi-tes-toefl-itp-offline-2025/#respond">Leave a comment</a></span>
+        </footer>
+      </article>
+
+      <!-- POST 4 -->
+      <article class="post hentry">
+        <header class="entry-header">
+          <h2 class="entry-title">
+            <a href="https://psb.unpatti.ac.id/2025/03/pengumuman-tes-toefl-prediction-2025-2/" rel="bookmark">
+              Pengumuman Tes TOEFL Prediction 2025
+            </a>
+          </h2>
+          <div class="entry-meta">
+            Posted on
+            <a href="https://psb.unpatti.ac.id/2025/03/pengumuman-tes-toefl-prediction-2025-2/">March 18, 2025</a>
+            by
+            <a href="https://psb.unpatti.ac.id/author/nimdapsb/">PSB CMS Master</a>
+          </div>
+        </header>
+        <div class="entry-content">
+          <p>TOEFL Prediction adalah persyaratan Ujian Sarjana/Wisuda bagi civitas akademika UNPATTI.<br>
+          Namun sertifikat TOEFL PREDICTION juga digunakan dan menjadi persyaratan untuk mendaftar dan pemberkasan lain.<br>
+          Segera daftar untuk mengikuti tes.</p>
+          <p>Tes dijalankan pada hari Rabu dan Jumat setiap minggunya.</p>
+          <p>Pendaftaran dilakukan secara online dengan menggunakan Link di bawah Ini:</p>
+          <p><a href="https://bit.ly/TOEFLPrediction_2025" target="_blank" rel="noopener">https://bit.ly/TOEFLPrediction_2025</a></p>
+          <p>Pembayaran WAJIB dilakukan lewat Nomor rekening yang baru, bagi Bapak/Ibu yang keliru dalam mentransfer pada Rekening lama a.n ibu Helena M.A.Rijoly pembayaran tidak akan dilayani. Nomor rekening baru yaitu:<br>
+          <strong>Bank Mandiri<br>
+          No Rekening : 186-00-0514440-3<br>
+          A.n Irma Kesaulya</strong></p>
+          <p>Demikian Informasinya</p>
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2025/03/WhatsApp-Image-2025-03-10-at-11.55.42-726x1024.jpeg" alt="Flyer TOEFL Prediction 2025" />
+        </div>
+        <footer class="entry-footer">
+          <span class="cat-links">Posted in
+            <a href="https://psb.unpatti.ac.id/category/informasi/" rel="category tag">Informasi</a>,
+            <a href="https://psb.unpatti.ac.id/category/pengumuman/" rel="category tag">Pengumuman</a>
+          </span>
+          <span class="comments-link"><a href="https://psb.unpatti.ac.id/2025/03/pengumuman-tes-toefl-prediction-2025-2/#respond">Leave a comment</a></span>
+        </footer>
+      </article>
+
+      <!-- POST 5 -->
+      <article class="post hentry">
+        <header class="entry-header">
+          <h2 class="entry-title">
+            <a href="https://psb.unpatti.ac.id/2025/03/pengumuman-tes-toefl-itp-online-dan-offline-2025/" rel="bookmark">
+              Pengumuman Tes TOEFL ITP Online dan Offline 2025
+            </a>
+          </h2>
+          <div class="entry-meta">
+            Posted on
+            <a href="https://psb.unpatti.ac.id/2025/03/pengumuman-tes-toefl-itp-online-dan-offline-2025/">March 14, 2025</a>
+            by
+            <a href="https://psb.unpatti.ac.id/author/nimdapsb/">PSB CMS Master</a>
+          </div>
+        </header>
+        <div class="entry-content">
+          <p><strong>INFORMASI PENDAFTARAN TOEFL ITP</strong></p>
+          <ol>
+            <li>PERUBAHAN BIAYA TES: Berdasarkan surat edaran dari IIEF-ETS maka mulai Januari 2025 telah dilakukan penyesuaian biaya Tes TOEFL ITP yaitu menjadi Rp. 750,000,-/peserta/tes</li>
+            <li>Pendaftaran masih menggunakan link pendaftaran lama yaitu https://bit.ly/ITPUNPATTI2024</li>
+            <li>Rekening transfer masih menggunakan rekening transfer yang sama seperti tahun lalu.</li>
+          </ol>
+          <p>Lebih Jelasnya dapat dilihat pada Flyer di bawah Ini:</p>
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2025/03/WhatsApp-Image-2025-03-14-at-12.42.31-724x1024.jpeg" alt="Flyer TOEFL ITP 2025 (1)" />
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2025/03/WhatsApp-Image-2025-03-14-at-12.42.24-724x1024.jpeg" alt="Flyer TOEFL ITP 2025 (2)" />
+          <p>Link Pendaftaran dapat di unggah di <a href="https://bit.ly/ITPUNPATTI2024" target="_blank" rel="noopener">sini</a></p>
+          <p>Terima Kasih</p>
+        </div>
+        <footer class="entry-footer">
+          <span class="cat-links">Posted in
+            <a href="https://psb.unpatti.ac.id/category/informasi/" rel="category tag">Informasi</a>,
+            <a href="https://psb.unpatti.ac.id/category/pengumuman/" rel="category tag">Pengumuman</a>
+          </span>
+          <span class="comments-link"><a href="https://psb.unpatti.ac.id/2025/03/pengumuman-tes-toefl-itp-online-dan-offline-2025/#respond">Leave a comment</a></span>
+        </footer>
+      </article>
+
+      <!-- POST 6 -->
+      <article class="post hentry">
+        <header class="entry-header">
+          <h2 class="entry-title">
+            <a href="https://psb.unpatti.ac.id/2025/02/pengumuman-tes-toefl-itp-2025/" rel="bookmark">
+              Pengumuman Tes TOEFL ITP 2025
+            </a>
+          </h2>
+          <div class="entry-meta">
+            Posted on
+            <a href="https://psb.unpatti.ac.id/2025/02/pengumuman-tes-toefl-itp-2025/">February 6, 2025</a>
+            by
+            <a href="https://psb.unpatti.ac.id/author/nimdapsb/">PSB CMS Master</a>
+          </div>
+        </header>
+        <div class="entry-content">
+          <p><strong>INFORMASI PENDAFTARAN TOEFL ITP</strong></p>
+          <ol>
+            <li>PERUBAHAN BIAYA TES: Berdasarkan surat edaran dari IIEF-ETS maka mulai Januari 2025 telah dilakukan penyesuaian biaya Tes TOEFL ITP yaitu menjadi Rp. 750,000,-/peserta/tes</li>
+            <li>Pendaftaran masih menggunakan link pendaftaran lama yaitu https://bit.ly/ITPUNPATTI2024</li>
+            <li>Rekening transfer masih menggunakan rekening transfer yang sama seperti tahun lalu.</li>
+          </ol>
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-06-at-09.52.27-1-724x1024.jpeg" alt="Flyer TOEFL ITP Feb 2025 (1)" />
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-06-at-09.52.28-1-724x1024.jpeg" alt="Flyer TOEFL ITP Feb 2025 (2)" />
+          <p>Klik Link Pendaftaran di <a href="https://bit.ly/ITPUNPATTI2024" target="_blank" rel="noopener">Sini</a></p>
+          <p>Terima Kasih</p>
+        </div>
+        <footer class="entry-footer">
+          <span class="cat-links">Posted in
+            <a href="https://psb.unpatti.ac.id/category/informasi/" rel="category tag">Informasi</a>,
+            <a href="https://psb.unpatti.ac.id/category/pengumuman/" rel="category tag">Pengumuman</a>
+          </span>
+          <span class="comments-link"><a href="https://psb.unpatti.ac.id/2025/02/pengumuman-tes-toefl-itp-2025/#respond">Leave a comment</a></span>
+        </footer>
+      </article>
+
+      <!-- POST 7 -->
+      <article class="post hentry">
+        <header class="entry-header">
+          <h2 class="entry-title">
+            <a href="https://psb.unpatti.ac.id/2025/02/informasi-kursus-bahasa-inggris-dan-bahasa-jerman-tahun-2025/" rel="bookmark">
+              Informasi Kursus Bahasa Inggris dan Bahasa Jerman Tahun 2025
+            </a>
+          </h2>
+          <div class="entry-meta">
+            Posted on
+            <a href="https://psb.unpatti.ac.id/2025/02/informasi-kursus-bahasa-inggris-dan-bahasa-jerman-tahun-2025/">February 3, 2025</a>
+            by
+            <a href="https://psb.unpatti.ac.id/author/nimdapsb/">PSB CMS Master</a>
+          </div>
+        </header>
+        <div class="entry-content">
+          <p>Berikut ini informasi pelaksanaan kursus di Pusat Studi Bahasa:</p>
+          <p>Ayo jangan sampai ketinggalan. daftarkan Diri Anda dan Ikuti Kursus di Pusat Studi Bahasa Universitas Pattimura. jika Anda Tertarik dapat mendaftar pada tautan di <a href="https://bit.ly/Courses01-2025" target="_blank" rel="noopener">sini</a></p>
+          <p>Terima Kasih!</p>
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-03-at-16.23.00-724x1024.jpeg" alt="Flyer Kursus Bahasa 2025" />
+        </div>
+        <footer class="entry-footer">
+          <span class="cat-links">Posted in
+            <a href="https://psb.unpatti.ac.id/category/informasi/" rel="category tag">Informasi</a>,
+            <a href="https://psb.unpatti.ac.id/category/pengumuman/" rel="category tag">Pengumuman</a>
+          </span>
+          <span class="comments-link"><a href="https://psb.unpatti.ac.id/2025/02/informasi-kursus-bahasa-inggris-dan-bahasa-jerman-tahun-2025/#respond">Leave a comment</a></span>
+        </footer>
+      </article>
+
+      <!-- POST 8 -->
+      <article class="post hentry">
+        <header class="entry-header">
+          <h2 class="entry-title">
+            <a href="https://psb.unpatti.ac.id/2025/01/pengumuman-tes-toefl-prediction-2025/" rel="bookmark">
+              Pengumuman Tes Toefl Prediction 2025
+            </a>
+          </h2>
+          <div class="entry-meta">
+            Posted on
+            <a href="https://psb.unpatti.ac.id/2025/01/pengumuman-tes-toefl-prediction-2025/">January 30, 2025</a>
+            by
+            <a href="https://psb.unpatti.ac.id/author/nimdapsb/">PSB CMS Master</a>
+          </div>
+        </header>
+        <div class="entry-content">
+          <p>TOEFL Prediction adalah persyaratan Ujian Sarjana/Wisuda bagi civitas akademika UNPATTI.<br>
+          Namun sertifikat TOEFL PREDICTION juga digunakan dan menjadi persyaratan untuk mendaftar dan pemberkasan lain.<br>
+          Segera daftar untuk mengikuti tes.</p>
+          <p>Tes dijalankan pada hari Rabu dan Jumat setiap minggunya.</p>
+          <p>Pendaftaran dilakukan secara online dengan menggunakan Link di bawah Ini:</p>
+          <p><a href="https://bit.ly/TOEFLPrediction_2025" target="_blank" rel="noopener">https://bit.ly/TOEFLPrediction_2025</a></p>
+          <p>Pembayaran WAJIB dilakukan lewat Nomor rekening yang baru, bagi Bapak/Ibu yang keliru dalam mentransfer pada Rekening lama a.n ibu Helena M.A.Rijoly pembayaran tidak akan dilayani. Nomor rekening baru yaitu:<br>
+          <strong>Bank Mandiri<br>
+          No Rekening : 186-00-0514440-3<br>
+          A.n Irma Kesaulya</strong></p>
+          <p>Demikian Informasinya!</p>
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-06-at-09.57.07-726x1024.jpeg" alt="Flyer TOEFL Prediction Jan 2025" />
+        </div>
+        <footer class="entry-footer">
+          <span class="cat-links">Posted in
+            <a href="https://psb.unpatti.ac.id/category/informasi/" rel="category tag">Informasi</a>
+          </span>
+          <span class="comments-link"><a href="https://psb.unpatti.ac.id/2025/01/pengumuman-tes-toefl-prediction-2025/#respond">Leave a comment</a></span>
+        </footer>
+      </article>
+
+      <!-- POST 9 -->
+      <article class="post hentry">
+        <header class="entry-header">
+          <h2 class="entry-title">
+            <a href="https://psb.unpatti.ac.id/2024/09/pengumuman-tes-toefl-prediction/" rel="bookmark">
+              Pengumuman Tes TOEFL Prediction
+            </a>
+          </h2>
+          <div class="entry-meta">
+            Posted on
+            <a href="https://psb.unpatti.ac.id/2024/09/pengumuman-tes-toefl-prediction/">September 25, 2024</a>
+            by
+            <a href="https://psb.unpatti.ac.id/author/nimdapsb/">PSB CMS Master</a>
+          </div>
+        </header>
+        <div class="entry-content">
+          <p>TOEFL Prediction adalah persyaratan Ujian Sarjana/Wisuda bagi civitas akademika UNPATTI.<br>
+          Namun sertifikat TOEFL PREDICTION juga digunakan dan menjadi persyaratan untuk mendaftar dan pemberkasan lain.<br>
+          Segera daftar untuk mengikuti tes.</p>
+          <p>Tes dijalankan pada hari Rabu dan Jumat setiap minggunya.</p>
+          <p>Pendaftaran dilakukan secara online dengan menggunakan Link https://bit.ly//Prediction-09</p>
+          <p>Pembayaran WAJIB dilakukan lewat Nomor rekening yang baru, bagi Bapak/Ibu yang keliru dalam mentransfer pada Rekening lama a.n ibu Helena M.A.Rijoly pembayaran tidak akan dilayani. Nomor rekening baru yaitu:<br>
+          <strong>Bank Mandiri<br>
+          No Rekening : 186-00-0514440-3<br>
+          A.n Irma Kesaulya</strong></p>
+          <p>Demikian Informasinya!</p>
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2024/09/WhatsApp-Image-2024-09-10-at-16.43.57-726x1024.jpeg" alt="Flyer TOEFL Prediction Sept 2024" />
+        </div>
+        <footer class="entry-footer">
+          <span class="cat-links">Posted in
+            <a href="https://psb.unpatti.ac.id/category/informasi/" rel="category tag">Informasi</a>,
+            <a href="https://psb.unpatti.ac.id/category/pengumuman/" rel="category tag">Pengumuman</a>
+          </span>
+          <span class="comments-link"><a href="https://psb.unpatti.ac.id/2024/09/pengumuman-tes-toefl-prediction/#respond">Leave a comment</a></span>
+        </footer>
+      </article>
+
+      <!-- POST 10 -->
+      <article class="post hentry">
+        <header class="entry-header">
+          <h2 class="entry-title">
+            <a href="https://psb.unpatti.ac.id/2024/09/kegiatan-the-8th-unpattis-lingua-culture-and-education-expo-2024/" rel="bookmark">
+              &#8220;Kegiatan The 8th Unpatti&#8217;s Lingua, Culture and Education Expo 2024&#8221;
+            </a>
+          </h2>
+          <div class="entry-meta">
+            Posted on
+            <a href="https://psb.unpatti.ac.id/2024/09/kegiatan-the-8th-unpattis-lingua-culture-and-education-expo-2024/">September 25, 2024</a>
+            by
+            <a href="https://psb.unpatti.ac.id/author/nimdapsb/">PSB CMS Master</a>
+          </div>
+        </header>
+        <div class="entry-content">
+          <h3><strong>Bagi yang sedang mencari Informasi Beasiswa, di dalam maupun di luar Negeri, ingin mengetahui kebudayaan di luar Negeri, dan yang ingin mengikuti kursus sehari bahasa Asing, serta lomba-lomba. Pusat Studi Bahasa kembali menyelenggarakan Program <em>&#8220;The 8th Unpatti&#8217;s Lingua, Culture and Education Expo 2024&#8221;</em> bagi yang berminat dapat mendaftarkan diri melalui link pada flyer dibawah ini:</strong></h3>
+          <img src="https://psb.unpatti.ac.id/wp-content/uploads/2024/09/WhatsApp-Image-2024-09-13-at-09.23.28-1-724x1024.jpeg" alt="Flyer Expo 2024" />
+        </div>
+        <footer class="entry-footer">
+          <span class="cat-links">Posted in
+            <a href="https://psb.unpatti.ac.id/category/event/" rel="category tag">Event</a>,
+            <a href="https://psb.unpatti.ac.id/category/informasi/" rel="category tag">Informasi</a>
+          </span>
+          <span class="comments-link"><a href="https://psb.unpatti.ac.id/2024/09/kegiatan-the-8th-unpattis-lingua-culture-and-education-expo-2024/#respond">Leave a comment</a></span>
+        </footer>
+      </article>
+
+      <!-- POSTS NAVIGATION -->
+      <nav class="posts-navigation" role="navigation">
+        <div class="nav-links">
+          <a href="https://psb.unpatti.ac.id/page/2/">Older posts &#8594;</a>
+        </div>
+      </nav>
+
+    </main><!-- #main -->
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside id="secondary" class="widget-area" role="complementary">
+
+      <!-- Widget: Kunjungi Kami -->
+      <section class="widget">
+        <h2 class="widget-title">Kunjungi Kami</h2>
+        <p><strong>Alamat</strong></p>
+        <p>
+          Pusat Studi Bahasa (Laboratorium Bahasa) Universitas Pattimura<br>
+          Jl. Ir. M. Putuhena<br>
+          Kampus Poka<br>
+          Poka, Teluk Ambon, Ambon<br>
+          Maluku 97233
+        </p>
+        <p><strong>Jam Kerja</strong></p>
+        <p>Senin s.d Jumat, 8:00&#8211;16:30 WIT</p>
+      </section>
+
+      <!-- Widget: Lokasi -->
+      <section class="widget">
+        <h2 class="widget-title">Lokasi</h2>
+        <div class="widget-map">
+          <iframe
+            src="https://maps.google.com/maps?q=Pusat+Studi+Bahasa+Universitas+Pattimura+Kampus+Poka+Ambon&output=embed"
+            width="100%"
+            height="200"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Lokasi PSB UNPATTI"
+          ></iframe>
+        </div>
+      </section>
+
+      <!-- Widget: Hubungi Kami -->
+      <section class="widget">
+        <h2 class="widget-title">Hubungi Kami</h2>
+        <p><strong>Surel:</strong> <a href="mailto:psb.unpatti@gmail.com">psb.unpatti@gmail.com</a></p>
+      </section>
+
+    </aside><!-- #secondary -->
+
+  </div><!-- #primary -->
+</div><!-- #content -->
+
+<!-- ===================== FOOTER ===================== -->
+<footer id="colophon" class="site-footer" role="contentinfo">
+  <p>Theme by <a href="https://www.outtheboxthemes.com" target="_blank" rel="noopener">Out the Box</a></p>
+</footer>
+
+</body>
+</html>
